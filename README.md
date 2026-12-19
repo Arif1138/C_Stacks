@@ -1,16 +1,12 @@
-# Stack Implementation in C
+# Linked stack in C
 
-This repository contains a basic Stack data structure implementation written in C. 
-It demonstrates the LIFO (Last-In-First-Out) principle using standard operations.
+[stacks.c](stacks.c) implements a last-in, first-out stack using linked nodes. Push adds a new node at the head. Pop returns its value and frees that node. Both operations take O(1) time. Printing the stack visits every node.
 
-## Features
-- **Push:** Add an element to the top of the stack.
-- **Pop:** Remove and return the top element.
-- **Peek / Top:** View the top element without removing it.
-- **isEmpty / isFull:** Check the current state of the stack.
+## Compile and run
 
-## How to Run
-1. Compile the source code using a C compiler (e.g., GCC):
-   gcc stacks.c -o stacks
-2. Run the compiled executable:
-   ./stacks.c
+```bash
+gcc -std=c11 -Wall -Wextra stacks.c -o stacks
+./stacks
+```
+
+Enter `1` and a number to push, `2` to pop, or `3` to exit. Push 10 and then 20. The first pop should return 20 and leave 10 on top.
